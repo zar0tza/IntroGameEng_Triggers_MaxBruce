@@ -7,14 +7,20 @@ using UnityEngine;
 public class TriggerSetActive : MonoBehaviour
 { 
     public GameObject targetObject;
-    
-    void OnTriggerEnter(Collider other)
+
+
+    void Start()
     {
         targetObject.SetActive(false);
     }
 
-    void OnTriggerExit(Collider other)
+    void OnTriggerEnter(Collider other)
     {
         targetObject.SetActive(true);
+    }
+
+    void OnTriggerExit(Collider other)
+    {
+        targetObject.SetActive(false);
     }       
 }
