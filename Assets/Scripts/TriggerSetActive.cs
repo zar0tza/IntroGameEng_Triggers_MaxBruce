@@ -8,7 +8,6 @@ public class TriggerSetActive : MonoBehaviour
 { 
     public GameObject targetObject;
 
-
     void Start()
     {
         targetObject.SetActive(false);
